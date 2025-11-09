@@ -3,8 +3,9 @@
     "_id": "prod_sample_1",
     "title": "Natural Body Wave Wig - 18 inch",
     "slug": "natural-body-wave-18",
-    "description": "Soft natural body wave, premium human hair.",
+    "description": "Soft natural body wave, premium human hair. Perfect for a natural, voluminous look. Made with 100% human hair for the most realistic appearance.",
     "price": 899.0,
+    "stock": 10,
     "variants": [
       {
         "id": "v1",
@@ -25,8 +26,9 @@
     "_id": "prod_sample_2",
     "title": "Straight Lace Front Wig - 16 inch",
     "slug": "straight-lacefront-16",
-    "description": "Sleek straight lace front for a flawless hairline.",
+    "description": "Sleek straight lace front for a flawless hairline. Easy to style and maintain. Premium quality human hair with natural look and feel.",
     "price": 749.0,
+    "stock": 8,
     "variants": [
       {
         "id": "v1",
@@ -41,6 +43,191 @@
     "categories": [
       "wigs",
       "straight"
+    ]
+  },
+  {
+    "_id": "prod_sample_3",
+    "title": "Curly Human Hair Wig - 20 inch",
+    "slug": "curly-human-hair-20",
+    "description": "Beautiful curly human hair wig with natural bounce and volume. Perfect for special occasions or daily wear. Highly versatile and easy to style.",
+    "price": 1099.0,
+    "stock": 12,
+    "variants": [
+      {
+        "id": "v1",
+        "name": "20 inch",
+        "sku": "CHH-20",
+        "stock": 12
+      }
+    ],
+    "images": [
+      "https://via.placeholder.com/600x600.png?text=Curly+20"
+    ],
+    "categories": [
+      "wigs",
+      "curly"
+    ]
+  },
+  {
+    "_id": "prod_sample_4",
+    "title": "Bob Cut Wig - 12 inch",
+    "slug": "bob-cut-wig-12",
+    "description": "Chic bob cut wig for a modern, stylish look. Low maintenance and perfect for everyday wear. Made with premium synthetic fiber.",
+    "price": 599.0,
+    "stock": 15,
+    "variants": [
+      {
+        "id": "v1",
+        "name": "12 inch",
+        "sku": "BCW-12",
+        "stock": 15
+      }
+    ],
+    "images": [
+      "https://via.placeholder.com/600x600.png?text=Bob+Cut+12"
+    ],
+    "categories": [
+      "wigs",
+      "bob"
+    ]
+  },
+  {
+    "_id": "prod_sample_5",
+    "title": "Long Wavy Extension - 24 inch",
+    "slug": "long-wavy-extension-24",
+    "description": "Long wavy hair extensions for added length and volume. Clip-in design for easy application. Perfect for special events.",
+    "price": 1299.0,
+    "stock": 6,
+    "variants": [
+      {
+        "id": "v1",
+        "name": "24 inch",
+        "sku": "LWE-24",
+        "stock": 6
+      }
+    ],
+    "images": [
+      "https://via.placeholder.com/600x600.png?text=Wavy+Extension+24"
+    ],
+    "categories": [
+      "extensions",
+      "wavy"
+    ]
+  },
+  {
+    "_id": "prod_sample_6",
+    "title": "Ombre Wig - 22 inch",
+    "slug": "ombre-wig-22",
+    "description": "Stylish ombre wig with beautiful color gradient. Perfect for a trendy, fashionable look. Made with high-quality synthetic hair.",
+    "price": 849.0,
+    "stock": 9,
+    "variants": [
+      {
+        "id": "v1",
+        "name": "22 inch",
+        "sku": "OMW-22",
+        "stock": 9
+      }
+    ],
+    "images": [
+      "https://via.placeholder.com/600x600.png?text=Ombre+22"
+    ],
+    "categories": [
+      "wigs",
+      "ombre"
+    ]
+  },
+  {
+    "_id": "prod_sample_7",
+    "title": "Short Pixie Wig - 8 inch",
+    "slug": "short-pixie-wig-8",
+    "description": "Bold and modern pixie cut wig. Easy to maintain and perfect for a confident, edgy look. Great for daily wear.",
+    "price": 499.0,
+    "stock": 11,
+    "variants": [
+      {
+        "id": "v1",
+        "name": "8 inch",
+        "sku": "SPW-8",
+        "stock": 11
+      }
+    ],
+    "images": [
+      "https://via.placeholder.com/600x600.png?text=Pixie+8"
+    ],
+    "categories": [
+      "wigs",
+      "short"
+    ]
+  },
+  {
+    "_id": "prod_sample_8",
+    "title": "Braided Wig - 18 inch",
+    "slug": "braided-wig-18",
+    "description": "Elegant braided wig with intricate design. Perfect for a sophisticated, polished look. Ready to wear, no styling needed.",
+    "price": 999.0,
+    "stock": 7,
+    "variants": [
+      {
+        "id": "v1",
+        "name": "18 inch",
+        "sku": "BRW-18",
+        "stock": 7
+      }
+    ],
+    "images": [
+      "https://via.placeholder.com/600x600.png?text=Braided+18"
+    ],
+    "categories": [
+      "wigs",
+      "braided"
+    ]
+  },
+  {
+    "_id": "prod_sample_9",
+    "title": "Straight Hair Extension Set - 20 inch",
+    "slug": "straight-extension-set-20",
+    "description": "Complete set of straight hair extensions. Clip-in design for easy application and removal. Add length and volume instantly.",
+    "price": 1199.0,
+    "stock": 5,
+    "variants": [
+      {
+        "id": "v1",
+        "name": "20 inch",
+        "sku": "SHE-20",
+        "stock": 5
+      }
+    ],
+    "images": [
+      "https://via.placeholder.com/600x600.png?text=Straight+Extension+20"
+    ],
+    "categories": [
+      "extensions",
+      "straight"
+    ]
+  },
+  {
+    "_id": "prod_sample_10",
+    "title": "Natural Wave Full Lace Wig - 16 inch",
+    "slug": "natural-wave-full-lace-16",
+    "description": "Premium full lace wig with natural wave pattern. Most realistic appearance with invisible hairline. Hand-tied for ultimate comfort.",
+    "price": 1499.0,
+    "stock": 4,
+    "variants": [
+      {
+        "id": "v1",
+        "name": "16 inch",
+        "sku": "NWFL-16",
+        "stock": 4
+      }
+    ],
+    "images": [
+      "https://via.placeholder.com/600x600.png?text=Full+Lace+16"
+    ],
+    "categories": [
+      "wigs",
+      "full-lace",
+      "natural-wave"
     ]
   }
 ]
